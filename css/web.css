@@ -31,7 +31,8 @@ ul,ol{padding-left:1.2em}button,input,textarea{font:inherit;color:inherit}
 .menu .sub>button::after{content:"";display:inline-block;width:.42em;height:.42em;margin-left:.5em;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-.18em) rotate(45deg)}
 .menu a:not(.btn):hover,.menu button:hover,.menu .activa,.menu [aria-current]{color:var(--teal-t)}
 .menu>li>[aria-current],.menu .activa{box-shadow:inset 0 -3px var(--teal)}
-.menu .cta{margin-left:.7rem}
+.menu .cta{margin-left:.7rem}.menu a,.menu button{white-space:nowrap}
+@media(min-width:1021px) and (max-width:1220px){.cab-in{gap:1rem}.logo img{width:200px}.menu a:not(.btn),.menu button{padding-inline:.55rem}.menu .cta{margin-left:.4rem}.menu .btn{padding-inline:1rem}}
 .sub ul{display:none;position:absolute;top:100%;left:0;min-width:290px;margin:0;padding:.5rem 0;list-style:none;background:#fff;border:1px solid var(--linea);border-top:3px solid var(--teal)}
 .sub ul a:not(.btn){padding:.55rem 1.2rem}.sub ul a:hover{background:var(--espuma)}
 .sub button[aria-expanded=true]+ul{display:block}
